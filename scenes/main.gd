@@ -37,8 +37,10 @@ func _input(event):
 	if game_over == false:
 		if event is InputEventMouseButton:
 			if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+				$click.play()
 				if game_running == false:
 					start_game()
+					
 				else:
 					if $Bird.flying:
 						$Bird.flap()
@@ -92,6 +94,8 @@ func stop_game():
 	$Bird.flying = false
 	game_running = false
 	game_over = true
+	$die.play()
+	
 	
 func bird_hit():
 	$Bird.falling = true

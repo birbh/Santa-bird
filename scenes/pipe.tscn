@@ -10,46 +10,48 @@ size = Vector2(78, 36)
 size = Vector2(72, 524)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_h5r4x"]
-size = Vector2(78, 36)
+size = Vector2(78, 26)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0wuvw"]
-size = Vector2(72, 524)
+size = Vector2(72, 437)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_51tso"]
-size = Vector2(20, 198)
+size = Vector2(20, 293)
 
-[node name="Pipe" type="Area2D" groups=["pipes"]]
+[node name="Pipe" type="Area2D" unique_id=1021466591 groups=["pipes"]]
 script = ExtResource("1_i8p56")
 
-[node name="Lower" type="Sprite2D" parent="."]
+[node name="Lower" type="Sprite2D" parent="." unique_id=1770118399]
 texture = ExtResource("2_jcmtj")
 offset = Vector2(0, 380)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1670247803]
 position = Vector2(0, 118)
 shape = SubResource("RectangleShape2D_rnnky")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=565777406]
 position = Vector2(0, 398)
 shape = SubResource("RectangleShape2D_6a0s2")
 
-[node name="Upper" type="Sprite2D" parent="."]
+[node name="Upper" type="Sprite2D" parent="." unique_id=1165698693]
+position = Vector2(0, -110.785706)
+scale = Vector2(1, 0.83214283)
 texture = ExtResource("2_jcmtj")
 offset = Vector2(0, -380)
 flip_v = true
 
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="."]
-position = Vector2(0, -118)
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1500321042]
+position = Vector2(0, -208)
 shape = SubResource("RectangleShape2D_h5r4x")
 
-[node name="CollisionShape2D4" type="CollisionShape2D" parent="."]
-position = Vector2(0, -398)
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=444162453]
+position = Vector2(0, -441.5)
 shape = SubResource("RectangleShape2D_0wuvw")
 
-[node name="ScoreArea" type="Area2D" parent="."]
+[node name="ScoreArea" type="Area2D" parent="." unique_id=871946044]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreArea"]
-position = Vector2(59, 1)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreArea" unique_id=1724377147]
+position = Vector2(59, -46.5)
 shape = SubResource("RectangleShape2D_51tso")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
